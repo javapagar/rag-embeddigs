@@ -5,7 +5,7 @@ sobre la que se pueden hacer consultas de similitud.
 ### Requisitos
 - Make: [documentacinón oficial](https://www.gnu.org/software/make/)
 - Docker: [documentación oficial](https://docs.docker.com/get-docker/)
-- uv: [documentacion oficial] (https://docs.astral.sh/uv/)
+- uv: [documentacion oficial](https://docs.astral.sh/uv/)
 - python 3.13
 
 ### Qdrant
