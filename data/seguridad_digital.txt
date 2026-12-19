@@ -1,0 +1,11 @@
+CONTRASEÑAS
+Una contraseña larga y diferente para cada servicio dificulta los accesos no autorizados. Un gestor de contraseñas puede ayudar a almacenarlas sin reutilizarlas.
+
+VERIFICACIÓN
+La autenticación en dos pasos añade una segunda barrera de seguridad. Conviene revisar las alertas de inicio de sesión y cerrar sesiones en dispositivos compartidos.
+
+PHISHING
+Los mensajes urgentes que solicitan datos, pagos o códigos pueden ser fraudulentos. Es más seguro entrar en la web escribiendo la dirección manualmente que pulsar enlaces inesperados.
+
+COPIAS
+Las copias de seguridad protegen frente a fallos, pérdidas y secuestro de archivos. Deben probarse periódicamente y mantenerse separadas del dispositivo principal.

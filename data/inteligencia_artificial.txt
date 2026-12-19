@@ -1,0 +1,11 @@
+DEFINICIÓN
+La inteligencia artificial reúne técnicas que permiten a los sistemas reconocer patrones, generar resultados o tomar decisiones a partir de datos y reglas.
+
+DATOS
+La calidad y la representatividad de los datos influyen en el comportamiento de un modelo. Los datos incompletos o sesgados pueden producir resultados injustos.
+
+APLICACIONES
+Se utiliza para traducir textos, detectar anomalías, recomendar contenidos y asistir en tareas científicas. La supervisión humana sigue siendo importante en usos sensibles.
+
+RESPONSABILIDAD
+Un sistema debe evaluarse por su precisión, seguridad, transparencia y efecto social. Informar de sus límites ayuda a que las personas tomen decisiones más conscientes.

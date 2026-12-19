@@ -1,0 +1,11 @@
+LUZ
+La luz define el ambiente, el volumen y el color de una fotografía. La luz lateral resalta texturas, mientras que una fuente frontal produce una imagen más uniforme.
+
+ENCUADRE
+El encuadre decide qué aparece y qué queda fuera. Las líneas, los espacios vacíos y la posición del sujeto pueden dirigir la mirada hacia el elemento principal.
+
+EXPOSICIÓN
+La apertura, la velocidad y la sensibilidad determinan cuánta luz registra la cámara. Ajustarlas en conjunto permite controlar el desenfoque y el movimiento.
+
+EDICIÓN
+La edición puede corregir exposición, contraste y color sin perder naturalidad. Conviene conservar el archivo original y trabajar con copias para comparar resultados.

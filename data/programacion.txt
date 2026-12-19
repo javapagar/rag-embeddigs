@@ -1,0 +1,11 @@
+PROBLEMA
+Programar consiste en describir una solución mediante instrucciones que una máquina pueda ejecutar. Antes de escribir código conviene dividir el problema en partes pequeñas.
+
+ALGORITMOS
+Un algoritmo define pasos ordenados para transformar datos de entrada en un resultado. Probarlo con ejemplos sencillos permite descubrir ambigüedades y casos límite.
+
+CALIDAD
+Los nombres claros, las funciones pequeñas y las pruebas facilitan mantener un programa. El código debe ser comprensible para otras personas, no solo para quien lo escribió.
+
+APRENDIZAJE
+Leer errores, consultar documentación y practicar con proyectos concretos acelera la mejora. La programación combina lógica, creatividad y revisión constante.
