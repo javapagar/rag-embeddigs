@@ -5,8 +5,10 @@ from langchain_qdrant import QdrantVectorStore
 from qdrant_client import QdrantClient
 from qdrant_client.models import FieldCondition, Filter, MatchValue, VectorParams
 
+from src.vector_database.domain.vector_db_repository import VectorDBRepository
 
-class QdrantRepository:
+
+class QdrantRepository(VectorDBRepository):
     def __init__(
         self,
         url: str,
