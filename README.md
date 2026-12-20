@@ -29,7 +29,12 @@ make qdrant-stop
 - Web UI: localhost:6333/dashboard
 - GRPC API: localhost:6334
 
+### Pinecone
+https://www.pinecone.io/product/database/
+Se necesita una cuenta de pinecone, que ofrece una capa gratuita, y crear una api_key.
+
 ### Ejecución
+
 - para crear la BD
 ```bash
 uv run main_vector_db.py
